@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Akshayjith S 👋
+_S3 B.Tech Student in Computer Science & Engineering at Gregorian Institute of Technology_
 
-<!--
-**Akshayjith-s/Akshayjith-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my profile! I am a passionate CSE student focused on mastering data structures, backend logic, and exploring artificial intelligence.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎓 **Education:** Pursuing B.Tech in CSE at GIT, Kottayam (KTU Syllabus)
+- 🏆 **Certifications:** NASSCOM Digital Edge 101, AI Literacy (Entri)
+- 🔭 **Current Focus:** Deep diving into Data Structures & Algorithms (DSA) 
+- 🌱 **Learning:** Full Stack Web Development & Multimodal AI with Google AI Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack & Tools
+- **Languages:** Python, Java, C
+- **Frameworks & Platforms:** Google AI Studio (Gemini Models), Git, GitHub
+
+## 📈 My GitHub Stats
+<p align="left">
+  <img src="https://vercel.app" alt="GitHub Stats" width="48%"/>
+  <img src="https://herokuapp.com" alt="GitHub Streak" width="48%"/>
+</p>
